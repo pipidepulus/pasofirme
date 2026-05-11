@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: pasofirme-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -e .
+    startCommand: uvicorn src.main:app --host 0.0.0.0 --port $PORT
+
+  - type: worker
+    name: pasofirme-worker
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -e .
+    startCommand: python -m dramatiq src.workers.kb_ingestion_worker src.workers.kb_refresh_worker
+
+  - type: web
+    name: pasofirme-frontend
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start

@@ -1,0 +1,262 @@
+.
+├── DB_SCHEMA.sql
+├── KB
+│   ├── ABC-Comisarias-de-Familia-para-Autoridades-Territoriales.pdf
+│   ├── Constitución_Política_1_de_1991_Asamblea_Nacional_Constituyente.pdf
+│   ├── Guía Pedagógica para Comisarías de Familia.pdf
+│   ├── Ley_1564_de_2012.pdf
+│   ├── Ley_2097_de_2021.pdf
+│   ├── Ley_2220_de_2022.pdf
+│   ├── Ley_2541_de_2025_Congreso_de_la_República.pdf
+│   ├── Lineamiento_Tecnico_ICBF.pdf
+│   ├── Lineamientos Tecnico operativos Comisarias de Familia  (1).pdf
+│   ├── Modelo_Demanda_Ejecutiva.pdf
+│   ├── Paralelo sobre la Conciliación en Derecho.pdf
+│   ├── circular-unica-superintendencia-subsidio-familiar_0.pdf
+│   ├── codigo_civil_colombia.pdf
+│   ├── codigoinfancialey1098.pdf
+│   ├── concepto_icbf_0000025_2021.pdf
+│   └── m6-2.pdf
+├── backend
+│   ├── docker-compose.testdb.yml
+│   ├── migrations
+│   │   ├── 0001_kb_sources_kb_chunks.sql
+│   │   ├── 0002_cases_and_case_evidence.sql
+│   │   └── 0003_case_party_structure.sql
+│   ├── pasofirme.egg-info
+│   │   ├── PKG-INFO
+│   │   ├── SOURCES.txt
+│   │   ├── dependency_links.txt
+│   │   ├── requires.txt
+│   │   └── top_level.txt
+│   ├── pyproject.toml
+│   ├── scripts
+│   │   ├── bootstrap_test_db.sh
+│   │   └── run_postgres_integration_tests.sh
+│   ├── src
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-312.pyc
+│   │   │   ├── local_corpus_manifest.cpython-312.pyc
+│   │   │   └── main.cpython-312.pyc
+│   │   ├── agents
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-312.pyc
+│   │   │   │   ├── base.cpython-312.pyc
+│   │   │   │   ├── case_data_projection_agent.cpython-312.pyc
+│   │   │   │   ├── checklist_agent.cpython-312.pyc
+│   │   │   │   ├── dossier_agent.cpython-312.pyc
+│   │   │   │   └── evidence_intake_agent.cpython-312.pyc
+│   │   │   ├── base.py
+│   │   │   ├── case_data_projection_agent.py
+│   │   │   ├── checklist_agent.py
+│   │   │   ├── dossier_agent.py
+│   │   │   └── evidence_intake_agent.py
+│   │   ├── api
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   └── __init__.cpython-312.pyc
+│   │   │   └── routers
+│   │   │       ├── __init__.py
+│   │   │       ├── __pycache__
+│   │   │       │   ├── __init__.cpython-312.pyc
+│   │   │       │   ├── cases.cpython-312.pyc
+│   │   │       │   └── kb.cpython-312.pyc
+│   │   │       ├── cases.py
+│   │   │       └── kb.py
+│   │   ├── core
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-312.pyc
+│   │   │   │   ├── config.cpython-312.pyc
+│   │   │   │   ├── database.cpython-312.pyc
+│   │   │   │   └── queue.cpython-312.pyc
+│   │   │   ├── config.py
+│   │   │   ├── database.py
+│   │   │   └── queue.py
+│   │   ├── local_corpus_manifest.py
+│   │   ├── main.py
+│   │   ├── orchestrator
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-312.pyc
+│   │   │   │   └── case_workflow_orchestrator.cpython-312.pyc
+│   │   │   └── case_workflow_orchestrator.py
+│   │   ├── queues
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-312.pyc
+│   │   │   │   └── queue_names.cpython-312.pyc
+│   │   │   ├── queue_names.py
+│   │   │   └── task_payloads.py
+│   │   ├── repositories
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-312.pyc
+│   │   │   │   ├── case_evidence_repository.cpython-312.pyc
+│   │   │   │   ├── case_repository.cpython-312.pyc
+│   │   │   │   ├── kb_repository.cpython-312.pyc
+│   │   │   │   └── kb_source_repository.cpython-312.pyc
+│   │   │   ├── case_evidence_repository.py
+│   │   │   ├── case_repository.py
+│   │   │   ├── kb_repository.py
+│   │   │   └── kb_source_repository.py
+│   │   ├── schemas
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-312.pyc
+│   │   │   │   ├── cases.cpython-312.pyc
+│   │   │   │   └── kb.cpython-312.pyc
+│   │   │   ├── cases.py
+│   │   │   └── kb.py
+│   │   ├── services
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-312.pyc
+│   │   │   │   ├── audio_normalization_service.cpython-312.pyc
+│   │   │   │   ├── audio_transcription_service.cpython-312.pyc
+│   │   │   │   ├── case_service.cpython-312.pyc
+│   │   │   │   ├── chat_structuring_service.cpython-312.pyc
+│   │   │   │   ├── content_extraction_service.cpython-312.pyc
+│   │   │   │   ├── document_identity_extraction_service.cpython-312.pyc
+│   │   │   │   ├── dossier_generation_service.cpython-312.pyc
+│   │   │   │   ├── embedding_service.cpython-312.pyc
+│   │   │   │   ├── evidence_analysis_service.cpython-312.pyc
+│   │   │   │   ├── evidence_classification_service.cpython-312.pyc
+│   │   │   │   ├── evidence_moderation_service.cpython-312.pyc
+│   │   │   │   ├── expediente_checklist_service.cpython-312.pyc
+│   │   │   │   ├── kb_ingestion_service.cpython-312.pyc
+│   │   │   │   ├── kb_service.cpython-312.pyc
+│   │   │   │   ├── metadata_sanitization_service.cpython-312.pyc
+│   │   │   │   ├── narrative_moderation_service.cpython-312.pyc
+│   │   │   │   └── ocr_validation_error.cpython-312.pyc
+│   │   │   ├── audio_normalization_service.py
+│   │   │   ├── audio_transcription_service.py
+│   │   │   ├── case_service.py
+│   │   │   ├── chat_structuring_service.py
+│   │   │   ├── content_extraction_service.py
+│   │   │   ├── document_identity_extraction_service.py
+│   │   │   ├── dossier_generation_service.py
+│   │   │   ├── embedding_service.py
+│   │   │   ├── evidence_analysis_service.py
+│   │   │   ├── evidence_classification_service.py
+│   │   │   ├── evidence_moderation_service.py
+│   │   │   ├── expediente_checklist_service.py
+│   │   │   ├── kb_ingestion_service.py
+│   │   │   ├── kb_service.py
+│   │   │   ├── metadata_sanitization_service.py
+│   │   │   ├── narrative_moderation_service.py
+│   │   │   └── ocr_validation_error.py
+│   │   └── workers
+│   │       ├── __init__.py
+│   │       ├── __pycache__
+│   │       │   ├── __init__.cpython-312.pyc
+│   │       │   ├── kb_ingestion_worker.cpython-312.pyc
+│   │       │   └── kb_refresh_worker.cpython-312.pyc
+│   │       ├── kb_ingestion_worker.py
+│   │       └── kb_refresh_worker.py
+│   └── tests
+│       ├── __pycache__
+│       │   ├── test_case_party_data_compatibility.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_case_workflow_orchestrator.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_cases_integration_postgres.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_cases_router.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_content_extraction_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_document_identity_extraction_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_dossier_generation_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_embedding_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_evidence_moderation_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_kb_ingestion_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_kb_integration_pgvector.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_kb_router.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_kb_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_metadata_sanitization_service.cpython-312-pytest-9.0.2.pyc
+│       │   ├── test_migration_sql.cpython-312-pytest-9.0.2.pyc
+│       │   └── test_narrative_moderation_service.cpython-312-pytest-9.0.2.pyc
+│       ├── test_case_party_data_compatibility.py
+│       ├── test_case_workflow_orchestrator.py
+│       ├── test_cases_integration_postgres.py
+│       ├── test_cases_router.py
+│       ├── test_content_extraction_service.py
+│       ├── test_document_identity_extraction_service.py
+│       ├── test_dossier_generation_service.py
+│       ├── test_embedding_service.py
+│       ├── test_evidence_moderation_service.py
+│       ├── test_kb_ingestion_service.py
+│       ├── test_kb_integration_pgvector.py
+│       ├── test_kb_router.py
+│       ├── test_kb_service.py
+│       ├── test_metadata_sanitization_service.py
+│       ├── test_migration_sql.py
+│       └── test_narrative_moderation_service.py
+├── docs
+│   ├── AGENTS.md
+│   ├── APPLICATION_MEMORY.md
+│   ├── DEPLOYMENT.md
+│   ├── ENGRAM_DEV_MEMORY.md
+│   ├── ETHICS.md
+│   ├── FASTAPI_ROUTES.md
+│   ├── FLOWS.md
+│   ├── IMPLEMENTATION_ARCHITECTURE.md
+│   ├── KB_CORPUS.md
+│   ├── MODEL_TASK_MATRIX.md
+│   ├── NEXT_ROUTES.md
+│   ├── README.md
+│   ├── SCHEMAS.md
+│   ├── SECURITY.md
+│   ├── SPEC_DRIVEN_DEVELOPMENT.md
+│   ├── SYSTEM_CONFIG.md
+│   ├── TESTS.md
+│   ├── TRACEABILITY_MATRIX.md
+│   ├── arquitectura.md
+│   ├── comandos.md
+│   ├── dossier_prueba_formato_judicial.docx
+│   ├── formato.html
+│   ├── pitch.md
+│   └── recoleccion_data real.md
+├── estructura.txt
+├── frontend
+│   ├── app
+│   │   ├── ayuda
+│   │   │   └── page.tsx
+│   │   ├── casos
+│   │   │   ├── [id]
+│   │   │   │   ├── evidencia
+│   │   │   │   │   └── [evidenceId]
+│   │   │   │   │       └── page.tsx
+│   │   │   │   └── page.tsx
+│   │   │   ├── nuevo
+│   │   │   │   ├── [step]
+│   │   │   │   │   └── page.tsx
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── favicon.ico
+│   │   │   └── route.ts
+│   │   ├── globals.css
+│   │   ├── icon.svg
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   └── shared
+│   │       ├── app-shell.tsx
+│   │       ├── case-api.ts
+│   │       ├── case-draft-store.ts
+│   │       ├── case-flow-client.tsx
+│   │       ├── case-types.ts
+│   │       └── workflow-trace-details.tsx
+│   ├── assets
+│   │   ├── pasofirme_logo.png
+│   │   └── pasofirme_logo.png:Zone.Identifier
+│   ├── next-env.d.ts
+│   ├── next.config.ts
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── styles.d.ts
+│   ├── tsconfig.json
+│   └── tsconfig.tsbuildinfo
+├── pasofirme.tar.gz
+├── pasofirme.zip
+├── render.yaml
+└── textenv.txt
+
+43 directories, 217 files

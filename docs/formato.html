@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demanda Ejecutiva de Alimentos</title>
+    <style>
+        /* Configuración de la "hoja" de papel */
+        body {
+            background-color: #e0e0e0; /* Color de fondo para resaltar el papel */
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .page {
+            background-color: white;
+            width: 210mm; /* Ancho A4 */
+            min-height: 297mm; /* Alto A4 */
+            padding: 30mm 25mm 25mm 30mm; /* Márgenes legales: Superior, Derecho, Inferior, Izquierdo */
+            margin: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3); /* Sombra para efecto de profundidad */
+            box-sizing: border-box;
+            color: #000;
+            line-height: 1.6; /* Interlineado legal */
+        }
+
+        /* Estilos de texto */
+        h1, h2, h3 {
+            text-transform: uppercase;
+            font-size: 14pt;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        h1 { text-align: center; font-size: 16pt; }
+        h2 { border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        
+        p, li {
+            font-size: 12pt;
+            text-align: justify; /* Texto justificado como documento legal */
+        }
+
+        .header-info {
+            margin-bottom: 40px;
+        }
+
+        .header-info div {
+            margin-bottom: 5px;
+        }
+
+        .ref-section {
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .signature-container {
+            margin-top: 60px;
+            width: 100%;
+        }
+
+        .signature-line {
+            border-top: 1px solid black;
+            width: 300px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 11pt;
+        }
+
+        .signature-wrapper {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+        }
+
+        /* Estilo para impresión */
+        @media print {
+            body { background-color: white; }
+            .page {
+                margin: 0;
+                box-shadow: none;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        
+        <!-- IDENTIFICACIÓN DEL JUEZ -->
+        <div class="header-info">
+            <strong>SEÑOR</strong><br>
+            <strong>JUEZ [INDICAR TIPO DE JUZGADO, EJ: DE FAMILIA] DE [CIUDAD/MUNICIPIO]</strong><br>
+            <strong>E. S. D.</strong> (En Su Despacho)
+        </div>
+
+        <!-- REFERENCIA DE LA DEMANDA -->
+        <div class="ref-section">
+            <div>REF: PROCESO EJECUTIVO DE ALIMENTOS</div>
+            <div>DEMANDANTE: [NOMBRE DE LA MADRE/PADRE QUE DEMANDA]</div>
+            <div>EN REPRESENTACIÓN DEL MENOR: [NOMBRE DEL NIÑO/A O ADOLESCENTE]</div>
+            <div>DEMANDADO: [NOMBRE DEL PADRE/MADRE AL QUE SE DEMANDA]</div>
+        </div>
+
+        <!-- IDENTIFICACIÓN DE LAS PARTES -->
+        <p>
+            <strong>[NOMBRE DEL DEMANDANTE]</strong>, mayor de edad, domiciliado(a) en la ciudad de [Ciudad], identificado(a) con la cédula de ciudadanía No. [Número] de [Lugar de expedición], actuando en nombre y representación legal de mi hijo(a) menor de edad <strong>[NOMBRE DEL MENOR]</strong>, conforme lo acredito con el Registro Civil de Nacimiento que adjunto a la presente, de manera respetuosa comparezco ante su despacho para promover <strong>DEMANDA EJECUTIVA DE ALIMENTOS</strong> en contra del señor(a) <strong>[NOMBRE DEL DEMANDADO]</strong>, también mayor de edad y domiciliado(a) en [Ciudad del demandado], con fundamento en los siguientes:
+        </p>
+
+        <!-- DESCRIPCIÓN DE LOS HECHOS -->
+        <h2>I. HECHOS</h2>
+        <ol>
+            <li><strong>EXISTENCIA DE LA OBLIGACIÓN:</strong> Que mediante [Indicar el título: Ej. Acta de Conciliación No. XXX de fecha XX/XX/XXXX], el demandado se obligó a suministrar por concepto de cuota alimentaria a favor de su hijo(a) la suma de [Monto en letras y números] mensuales.</li>
+            <li><strong>EXIGIBILIDAD:</strong> Que la obligación mencionada es clara, expresa y actualmente exigible, toda vez que el demandado ha incumplido con el pago de las cuotas correspondientes a los meses de [Mencionar los meses adeudados].</li>
+            <li><strong>INCUMPLIMIENTO:</strong> Que a la fecha de presentación de esta demanda, el demandado adeuda la suma total de $[Monto total de la deuda].</li>
+        </ol>
+
+        <!-- PRETENSIONES -->
+        <h2>II. PRETENSIONES</h2>
+        <p>Con fundamento en los hechos anteriormente expuestos, solicito al Señor Juez se sirva librar <strong>MANDAMIENTO DE PAGO</strong> en favor de mi hijo(a) [Nombre del menor] y en contra del demandado [Nombre del demandado], por las siguientes sumas:</p>
+        <ol>
+            <li><strong>PRIMERA:</strong> Por la suma de $[Monto de la deuda principal] por concepto de cuotas alimentarias adeudadas y vencidas.</li>
+            <li><strong>SEGUNDA:</strong> Por las cuotas alimentarias que se sigan causando mensualmente hasta que se verifique el pago total de la obligación.</li>
+            <li><strong>TERCERA:</strong> Por los intereses moratorios legales causados sobre las sumas adeudadas.</li>
+        </ol>
+
+        <!-- PRUEBAS DOCUMENTALES -->
+        <h2>III. PRUEBAS</h2>
+        <p>Para sustentar mis pretensiones, solicito tener como tales las siguientes:</p>
+        <p><strong>1. DOCUMENTALES:</strong></p>
+        <ul>
+            <li>Copia auténtica del [Acta de Conciliación / Sentencia Judicial] que constituye el título ejecutivo.</li>
+            <li>Registro Civil de Nacimiento del menor [Nombre del menor] para acreditar el parentesco.</li>
+        </ul>
+
+        <!-- FUNDAMENTOS DE DERECHO -->
+        <h2>IV. FUNDAMENTOS DE DERECHO</h2>
+        <p>Fundamento esta demanda en las siguientes disposiciones legales: Código de la Infancia y la Adolescencia, Código General del Proceso y demás normas concordantes.</p>
+
+        <!-- COMPETENCIA Y CUANTÍA -->
+        <h2>V. COMPETENCIA Y CUANTÍA</h2>
+        <p>Es usted competente, Señor Juez, por la naturaleza del asunto, por el domicilio del menor y por la cuantía, la cual estimo en la suma de $[Monto total de la deuda].</p>
+
+        <!-- NOTIFICACIONES -->
+        <h2>VI. NOTIFICACIONES</h2>
+        <p><strong>A la parte Demandante:</strong> [Dirección física], [Email], [Teléfono].</p>
+        <p><strong>A la parte Demandada:</strong> [Dirección física], [Email], [Teléfono].</p>
+
+        <!-- FIRMAS -->
+        <div class="signature-wrapper">
+            <div class="signature-line">
+                [NOMBRE DEL DEMANDANTE]<br>
+                C.C. No. [Número]
+            </div>
+            <div class="signature-line">
+                [NOMBRE DEL ABOGADO]<br>
+                T.P. No. [Número]
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
